@@ -1,0 +1,42 @@
+{
+  "name": "alpha-deca",
+  "version": "1.0.0",
+  "description": "A lightweight JavaScript library for generating random alphanumeric strings and characters",
+  "main": "app.js",
+  "type": "module",
+  "exports": {
+    ".": "./app.js"
+  },
+  "files": [
+    "app.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test.js",
+    "lint": "eslint app.js",
+    "format": "prettier --write app.js"
+  },
+  "keywords": [
+    "random",
+    "alphanumeric",
+    "string",
+    "generator",
+    "utility",
+    "javascript",
+    "es6"
+  ],
+  "author": "Tom Tarpey",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/decagondev/alpha-deca.git"
+  },
+  "bugs": {
+    "url": "https://github.com/decagondev/alpha-deca/issues"
+  },
+  "homepage": "https://github.com/decagondev/alpha-deca#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
