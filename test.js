@@ -36,7 +36,7 @@ const num6 = randomNumber(6);
 const num10 = randomNumber(10);
 console.log(`   ✅ 6-char number: ${num6} (length: ${num6.length})`);
 console.log(`   ✅ 10-char number: ${num10} (length: ${num10.length})`);
-console.log(`   ✅ All are alphanumeric: ${[num6, num10].every(s => /^[0-9A-Za-z]+$/.test(s))}\n`);
+console.log(`   ✅ All are numeric: ${[num6, num10].every(s => /^[0-9]+$/.test(s))}\n`);
 
 // Test uniqueness
 console.log('5. Testing uniqueness:');

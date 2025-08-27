@@ -82,20 +82,21 @@ const longId = randomString(16);    // e.g., "X5kL8mN2pQ9rS3tU"
 
 ### `randomNumber(length)`
 
-Generates a random string of specified length using alphanumeric characters.
-
-> **Note:** Currently identical to `randomString()`. May be enhanced in future versions to generate numeric-only strings.
+Generates a random string of specified length using only numeric characters (0-9).
 
 **Parameters:**
 - `length` (number) - The length of the string to generate
 
-**Returns:** `string` - A random string of the specified length
+**Returns:** `string` - A random numeric string of the specified length
 
 ```javascript
 import { randomNumber } from 'alpha-deca';
 
 const num = randomNumber(6);
-// Returns: "K9mN2p"
+// Returns: "847392"
+
+const shortNum = randomNumber(2);
+// Returns: "45"
 ```
 
 ## Use Cases
@@ -131,6 +132,15 @@ import { randomString } from 'alpha-deca';
 
 const resetToken = randomString(24);
 const verificationCode = randomString(6);
+```
+
+### Generate Numeric Codes
+```javascript
+import { randomNumber } from 'alpha-deca';
+
+const pinCode = randomNumber(4);        // e.g., "8473"
+const orderNumber = randomNumber(8);    // e.g., "56715382"
+const verificationCode = randomNumber(6); // e.g., "123456"
 ```
 
 ## Browser Usage

@@ -63,25 +63,23 @@ export function randomString(length) {
 }
 
 /**
- * Generates a random string of specified length using alphanumeric characters.
- * Note: This function is identical to randomString() and may be intended for 
- * generating numeric-only strings in the future.
+ * Generates a random string of specified length using only numeric characters (0-9).
  * 
  * @param {number} length - The length of the string to generate
- * @returns {string} A random string of the specified length
+ * @returns {string} A random numeric string of the specified length
  * 
  * @example
  * const num = randomNumber(6);
- * console.log(num); // 'K9mN2p'
+ * console.log(num); // '847392'
  * 
  * @example
  * const shortNum = randomNumber(2);
- * console.log(shortNum); // 'X5'
+ * console.log(shortNum); // '45'
  */
 export function randomNumber(length) {
     let result = '';
     for (let i = 0; i < length; i++) {
-        result += randomChar();
+        result += Math.floor(Math.random() * 10).toString();
     }
     return result;
 }
